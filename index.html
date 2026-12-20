@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shashank Ravi Bhagwat | Embedded Software Engineer</title>
+<meta name="description" content="Shashank Ravi Bhagwat: embedded software engineer with 2+ years on safety-critical systems at Honeywell Aerospace. M.S. Computer Engineering at Texas A&amp;M University, focused on systems software and computer architecture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b1016;
+    --panel: #10171f;
+    --ink: #dbe4ec;
+    --muted: #7a8896;
+    --rule: #26313d;
+    --ice: #8fd3ea;
+    --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; color-scheme: dark; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 1.02rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--ice); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  a:hover { color: #fff; }
+  a:focus-visible { outline: 2px solid var(--ice); outline-offset: 3px; }
+  ::selection { background: var(--ice); color: var(--bg); }
+  #bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+  .wrap { position: relative; z-index: 1; max-width: 1040px; margin: 0 auto; padding: 0 1.5rem; }
+
+  header.top { border-bottom: 1px solid var(--rule); }
+  header.top nav { display: flex; flex-wrap: wrap; gap: 0 2rem; font-family: var(--mono); font-size: 0.85rem; }
+  header.top a { color: var(--muted); text-decoration: none; padding: 1rem 0; border-bottom: 2px solid transparent; }
+  header.top a:hover { color: var(--ink); border-bottom-color: var(--ice); }
+
+  .hero { padding: 6rem 0 4rem; }
+  h1 {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: clamp(3rem, 10.5vw, 8.2rem);
+    line-height: 0.9;
+    letter-spacing: -0.045em;
+    margin: 0 0 2.5rem;
+    color: #f2f7fb;
+  }
+  .lede { max-width: 38em; font-size: 1.2rem; line-height: 1.55; margin: 0 0 1.25rem; color: var(--ink); }
+  .where { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); margin: 0; }
+
+
+  section { padding: 0.5rem 0 1rem; border-top: 1px solid var(--rule); margin-top: 4.5rem; }
+  h2 { font-family: var(--display); font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; margin: 1.75rem 0 2rem; color: #f2f7fb; }
+
+  .row { display: grid; grid-template-columns: 13rem 1fr; gap: 0.5rem 2.5rem; padding: 1.75rem 0; border-top: 1px solid var(--rule); }
+  .row:first-of-type { border-top: 0; padding-top: 0; }
+  .row .when { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); line-height: 1.55; padding-top: 0.3rem; }
+  .row h3 { font-family: var(--display); font-size: 1.25rem; font-weight: 800; margin: 0 0 0.25rem; letter-spacing: -0.015em; color: #f2f7fb; }
+  .row .sub { color: var(--muted); margin: 0 0 0.9rem; }
+  .row p { margin: 0 0 0.75rem; max-width: 42em; }
+  .row ul { margin: 0 0 1rem; padding-left: 1.1rem; max-width: 44em; }
+  .row li { margin-bottom: 0.55rem; }
+  .row li::marker { color: var(--ice); }
+  .tags { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); line-height: 1.7; }
+
+  .skills { margin: 0; }
+  .skills div { display: grid; grid-template-columns: 13rem 1fr; gap: 0.25rem 2.5rem; padding: 0.9rem 0; border-top: 1px solid var(--rule); }
+  .skills div:first-child { border-top: 0; padding-top: 0; }
+  .skills dt { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); padding-top: 0.15rem; }
+  .skills dd { margin: 0; }
+
+  .contact p { max-width: 36em; font-size: 1.15rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 0.75rem 2.25rem; font-family: var(--mono); font-size: 0.95rem; margin-top: 1.5rem; }
+
+  footer { margin-top: 4.5rem; padding: 1.5rem 0 3rem; border-top: 1px solid var(--rule); font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
+
+  @media (max-width: 700px) {
+    .row, .skills div { grid-template-columns: 1fr; gap: 0; }
+    .row .when { padding-top: 0; margin-bottom: 0.5rem; }
+    .skills dt { margin-bottom: 0.2rem; }
+    .hero { padding-top: 3.5rem; }
+    .lede { font-size: 1.08rem; }
+  }
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="wrap">
+  <header class="top">
+    <nav aria-label="Primary">
+      <a href="#experience">Experience</a>
+      <a href="#publication">Publication</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Shashank Ravi Bhagwat</h1>
+      <p class="lede">Embedded software engineer with 2+ years of experience building safety-critical systems. I'm pursuing an M.S. in Computer Engineering, specializing in systems software and computer architecture, with a focus on operating systems, memory management, processor architecture, and high-performance systems.</p>
+      <p class="where">College Station, Texas</p>
+    </div>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="row">
+        <div class="when">Oct 2024 – Aug 2026<br>Honeywell Aerospace, Bengaluru</div>
+        <div>
+          <h3>Embedded Engineer I, Control Systems</h3>
+          <p class="sub">Safety-critical control software in C on PowerPC (MPC5777C)</p>
+          <ul>
+            <li>Designed and developed embedded C software for temperature control systems, implementing real-time control under strict memory and timing constraints.</li>
+            <li>Led end-to-end development of the Discrete Output Interface, Position Sensor Interface, and Vapor Cycle Mode Transition modules: architecture, implementation, integration, debugging, verification, and validation.</li>
+            <li>Redesigned the Discrete Output platform software architecture, cutting source files and functions by about 50% and making the code reusable across multiple system configurations.</li>
+            <li>Ran static analysis with Polyspace and LDRA, resolving memory safety violations (including spatial violations) and other correctness issues. Critical defects dropped by about 70%.</li>
+            <li>Primary embedded engineer for Built-In Test, mode transitions, control monitoring, and the CAN and ARINC-429 communication modules. Delivered 3 prototype builds and 1 engineering release for system integration and validation.</li>
+            <li>Used GitHub Copilot and generative AI tools to build internal utilities for requirements traceability and test-script generation, reducing traceability analysis from about 1 week to 1 day.</li>
+          </ul>
+          <p class="tags">C, PowerPC, MPC5777C, CAN, ARINC-429, Polyspace, LDRA</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Mar 2024 – Sep 2024<br>Honeywell Aerospace, Bengaluru</div>
+        <div>
+          <h3>Intern, Embedded Engineer, Control Systems</h3>
+          <ul>
+            <li>Built an end-to-end CI/CD automation framework for safety-critical embedded software, covering build generation, static analysis, build deployment, test execution, and validation. It saves about 2,000 engineering hours a year.</li>
+            <li>Developed and debugged unit and integration test cases to verify functional correctness and performance.</li>
+          </ul>
+          <p class="tags">CI/CD, Atlassian Bamboo, static analysis, unit and integration testing</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Apr 2025</div>
+        <div>
+          <h3>Living the HTS DNA Award</h3>
+          <p class="sub">Honeywell Aerospace</p>
+          <p>Recognized by the VP, Honeywell India, for productivity and innovation in safety-critical embedded systems development.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="publication">
+      <h2>Publication</h2>
+      <div class="row">
+        <div class="when">June 2026<br>AeroCON 2026, Bengaluru</div>
+        <div>
+          <h3>Automating DO-178C Verification and Security Compliance in DevSecOps CI/CD Pipelines for Safety-Critical Avionics Software</h3>
+          <p class="sub">Bhagwat, S., Changappa, N., Nath, S.</p>
+          <p>Published and presented at AeroCON 2026 (acceptance rate about 20%).</p>
+          <p><a href="https://doi.org/10.4271/2026-26-0717">DOI: 10.4271/2026-26-0717</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="row">
+        <div class="when">ARM Cortex-M3<br>STM32F100</div>
+        <div>
+          <h3>Bare-metal task scheduler</h3>
+          <p>A task scheduler built directly on the hardware: SysTick-driven timing, per-task stacks, register save and restore, and context switching. I'm now porting FreeRTOS to the same board to study RTOS scheduling.</p>
+          <p class="tags">C, ARM Cortex-M3, SysTick, context switching, FreeRTOS</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">In progress<br>Zybo Z7, ARM Cortex-A</div>
+        <div>
+          <h3>Linux device drivers</h3>
+          <p>Working through kernel modules, user and kernel space interaction, and hardware-software communication on the Zybo Z7.</p>
+          <p class="tags">Linux kernel, device drivers, Zybo Z7</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="row">
+        <div class="when">Aug 2026 – May 2028<br>College Station, TX</div>
+        <div>
+          <h3>Texas A&amp;M University</h3>
+          <p class="sub">M.S. in Computer Engineering. GPA 3.67 / 4.0</p>
+          <p class="tags">Advanced Computer Architecture, Operating Systems, Analysis of Algorithms</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="when">Sep 2020 – Jun 2024<br>Bengaluru, India</div>
+        <div>
+          <h3>BMS College of Engineering</h3>
+          <p class="sub">B.E. in Electronics &amp; Communication Engineering. 8.40 / 10</p>
+          <p class="tags">Embedded Systems Design, Data Structures &amp; Applications</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>C, C++, Python, Bash, Assembly</dd></div>
+        <div><dt>Systems software</dt><dd>Operating systems, threads and process control, memory management, virtual memory, Linux kernel fundamentals, Linux device drivers, RTOS development</dd></div>
+        <div><dt>Embedded</dt><dd>Embedded C, bare-metal programming, real-time systems, FreeRTOS, embedded Linux, memory-constrained systems, memory controllers, I/O systems</dd></div>
+        <div><dt>Architecture</dt><dd>Microarchitecture, memory hierarchy, caches, pipelining, instruction-level, data-level, and thread-level parallelism, branch prediction, performance modeling, buses, DMA</dd></div>
+        <div><dt>Hardware</dt><dd>ARM Cortex-A/M, PowerPC, Verilog, FPGA, LPC1768, MPC5777C, Zybo Z7</dd></div>
+        <div><dt>Interfaces</dt><dd>CAN, ARINC-429, UART, I²C, SPI, TCP/IP</dd></div>
+        <div><dt>Verification and tools</dt><dd>Polyspace, LDRA, IBM Rhapsody, IBM ELM, Lauterbach TRACE32, Git/GitHub, CI/CD, Atlassian Bamboo, MATLAB, Xilinx Vivado, DevSecOps</dd></div>
+        <div><dt>Also</dt><dd>Machine learning, generative AI tools, Microsoft Azure</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Open to embedded and systems software internships and roles. Email is the fastest way to reach me.</p>
+      <div class="links">
+        <a href="mailto:shashankbhagwat18@gmail.com">shashankbhagwat18@gmail.com</a>
+        <a href="https://github.com/shashankbhagwat2310">GitHub</a>
+        <a href="https://www.linkedin.com/in/shashank-ravi-bhagwat-0565171ba/">LinkedIn</a>
+        <a href="resume.pdf">Resume (PDF)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Shashank Ravi Bhagwat</footer>
+</div>
+<script>
+(function () {
+  var c = document.getElementById('bg');
+  if (!c || !c.getContext) return;
+  var ctx = c.getContext('2d');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ICE = '143,211,234', G = 22;
+  var W, H, dpr, layer, traces, chip, pulses, last = 0, raf = 0;
+
+  function rng(a) {
+    return function () {
+      a |= 0; a = a + 0x6D2B79F5 | 0;
+      var t = Math.imul(a ^ a >>> 15, 1 | a);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+
+  function walk(r, x, y, dx, dy) {
+    var pts = [[x, y]], k = 9, steps = 3 + Math.floor(r() * 6);
+    for (var i = 0; i < steps; i++) {
+      var len = (2 + Math.floor(r() * 6)) * G;
+      x += dx * len; y += dy * len;
+      pts.push([x, y]);
+      if (x < -G || y < -G || x > W + G || y > H + G) break;
+      var ndx = dy !== 0 ? (r() < 0.5 ? -1 : 1) : 0;
+      var ndy = dx !== 0 ? (r() < 0.5 ? -1 : 1) : 0;
+      if (r() < 0.25) continue;
+      dx = ndx; dy = ndy;
+    }
+    // chamfer corners at 45 degrees
+    var out = [pts[0]];
+    for (var j = 1; j < pts.length - 1; j++) {
+      var a = pts[j - 1], b = pts[j], d = pts[j + 1];
+      var i1 = [Math.sign(b[0] - a[0]), Math.sign(b[1] - a[1])];
+      var i2 = [Math.sign(d[0] - b[0]), Math.sign(d[1] - b[1])];
+      if (i1[0] === i2[0] && i1[1] === i2[1]) { out.push(b); continue; }
+      out.push([b[0] - i1[0] * k, b[1] - i1[1] * k]);
+      out.push([b[0] + i2[0] * k, b[1] + i2[1] * k]);
+    }
+    out.push(pts[pts.length - 1]);
+    return out;
+  }
+
+  function measure(t) {
+    var cum = [0];
+    for (var i = 1; i < t.pts.length; i++) {
+      cum.push(cum[i - 1] + Math.hypot(t.pts[i][0] - t.pts[i - 1][0], t.pts[i][1] - t.pts[i - 1][1]));
+    }
+    t.cum = cum; t.len = cum[cum.length - 1];
+  }
+
+  function at(t, d) {
+    d = Math.max(0, Math.min(t.len, d));
+    for (var i = 1; i < t.cum.length; i++) {
+      if (d <= t.cum[i]) {
+        var f = (d - t.cum[i - 1]) / ((t.cum[i] - t.cum[i - 1]) || 1);
+        return [t.pts[i - 1][0] + (t.pts[i][0] - t.pts[i - 1][0]) * f,
+                t.pts[i - 1][1] + (t.pts[i][1] - t.pts[i - 1][1]) * f];
+      }
+    }
+    return t.pts[t.pts.length - 1];
+  }
+
+  function build() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = window.innerWidth; H = window.innerHeight;
+    c.width = W * dpr; c.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var r = rng(11), narrow = W < 700;
+    var size = Math.round(Math.min(W, H) * (narrow ? 0.4 : 0.34) / G) * G;
+    size = Math.max(size, G * 8);
+    var cx = Math.round((narrow ? W * 0.5 : W * 0.74) / G) * G;
+    var cy = Math.round((narrow ? H * 0.3 : H * 0.38) / G) * G;
+    chip = { x: cx - size / 2, y: cy - size / 2, s: size };
+    traces = [];
+    var n = narrow ? 6 : 8, i, t, st;
+    for (i = 1; i <= n; i++) {
+      st = Math.round(i * size / (n + 1) / G) * G;
+      var starts = [
+        [chip.x + st, chip.y, 0, -1], [chip.x + st, chip.y + size, 0, 1],
+        [chip.x, chip.y + st, -1, 0], [chip.x + size, chip.y + st, 1, 0]
+      ];
+      for (var q = 0; q < starts.length; q++) {
+        traces.push({ pts: walk(r, starts[q][0], starts[q][1], starts[q][2], starts[q][3]), pin: true });
+      }
+    }
+    var extra = narrow ? 10 : 22;
+    for (i = 0; i < extra; i++) {
+      var side = Math.floor(r() * 4), x, y, dx, dy;
+      if (side === 0) { x = 0; y = Math.round(r() * H / G) * G; dx = 1; dy = 0; }
+      else if (side === 1) { x = W; y = Math.round(r() * H / G) * G; dx = -1; dy = 0; }
+      else if (side === 2) { x = Math.round(r() * W / G) * G; y = H; dx = 0; dy = -1; }
+      else { x = Math.round(r() * W / G) * G; y = 0; dx = 0; dy = 1; }
+      traces.push({ pts: walk(r, x, y, dx, dy), pin: false });
+    }
+    traces.forEach(measure);
+    traces = traces.filter(function (t) { return t.len > G * 3; });
+
+    pulses = [];
+    var count = narrow ? 14 : 30;
+    for (i = 0; i < count; i++) pulses.push(newPulse(r, true));
+
+    // static layer
+    layer = document.createElement('canvas');
+    layer.width = W * dpr; layer.height = H * dpr;
+    var l = layer.getContext('2d');
+    l.setTransform(dpr, 0, 0, dpr, 0, 0);
+    l.lineJoin = 'miter'; l.lineCap = 'butt';
+    traces.forEach(function (t) {
+      l.strokeStyle = 'rgba(' + ICE + ',0.15)'; l.lineWidth = 1.5;
+      l.beginPath();
+      t.pts.forEach(function (p, k) { k ? l.lineTo(p[0], p[1]) : l.moveTo(p[0], p[1]); });
+      l.stroke();
+      var e = t.pts[t.pts.length - 1];
+      l.strokeStyle = 'rgba(' + ICE + ',0.3)'; l.lineWidth = 1.5;
+      l.beginPath(); l.arc(e[0], e[1], 3.5, 0, 6.2832); l.stroke();
+    });
+    drawChip(l);
+  }
+
+  function drawChip(l) {
+    var x = chip.x, y = chip.y, s = chip.s, n = narrowPins(), i, st;
+    l.fillStyle = 'rgba(16,23,31,0.92)';
+    l.strokeStyle = 'rgba(' + ICE + ',0.45)'; l.lineWidth = 1.5;
+    l.fillRect(x, y, s, s); l.strokeRect(x, y, s, s);
+    var m = s * 0.2;
+    l.strokeStyle = 'rgba(' + ICE + ',0.22)';
+    l.strokeRect(x + m, y + m, s - 2 * m, s - 2 * m);
+    l.beginPath(); l.arc(x + 12, y + 12, 3, 0, 6.2832); l.stroke();
+    l.fillStyle = 'rgba(' + ICE + ',0.4)';
+    l.font = '500 ' + Math.max(10, Math.round(s * 0.075)) + 'px "IBM Plex Mono", monospace';
+    l.textAlign = 'center'; l.textBaseline = 'middle';
+    l.fillText('MPC5777C', x + s / 2, y + s / 2);
+    l.strokeStyle = 'rgba(' + ICE + ',0.45)';
+    for (i = 1; i <= n; i++) {
+      st = Math.round(i * s / (n + 1) / G) * G;
+      l.beginPath();
+      l.moveTo(x + st, y); l.lineTo(x + st, y - 8);
+      l.moveTo(x + st, y + s); l.lineTo(x + st, y + s + 8);
+      l.moveTo(x, y + st); l.lineTo(x - 8, y + st);
+      l.moveTo(x + s, y + st); l.lineTo(x + s + 8, y + st);
+      l.stroke();
+    }
+  }
+  function narrowPins() { return W < 700 ? 6 : 8; }
+
+  function newPulse(r, scatter) {
+    var rr = r || Math.random;
+    var t = traces[Math.floor(rr() * traces.length)];
+    var fwd = t.pin ? rr() < 0.75 : rr() < 0.5;
+    return { t: t, fwd: fwd, d: scatter ? rr() * t.len : (fwd ? 0 : t.len), v: 70 + rr() * 110 };
+  }
+
+  function draw(dt, now) {
+    ctx.clearRect(0, 0, W, H);
+    ctx.drawImage(layer, 0, 0, W, H);
+    var glow = 0.05 + 0.04 * Math.sin(now / 900);
+    var m = chip.s * 0.2;
+    ctx.fillStyle = 'rgba(' + ICE + ',' + glow.toFixed(3) + ')';
+    ctx.fillRect(chip.x + m, chip.y + m, chip.s - 2 * m, chip.s - 2 * m);
+    for (var i = 0; i < pulses.length; i++) {
+      var p = pulses[i];
+      if (!reduce) p.d += (p.fwd ? 1 : -1) * p.v * dt;
+      if (p.d > p.t.len + 30 || p.d < -30) { pulses[i] = p = newPulse(null, false); }
+      for (var k = 0; k < 9; k++) {
+        var back = k * 7 * (p.fwd ? 1 : -1);
+        var pt = at(p.t, p.d - back);
+        ctx.fillStyle = 'rgba(' + ICE + ',' + (0.9 * (1 - k / 9)).toFixed(3) + ')';
+        ctx.beginPath(); ctx.arc(pt[0], pt[1], k === 0 ? 2.4 : 1.8 * (1 - k / 12), 0, 6.2832); ctx.fill();
+      }
+    }
+  }
+
+  function loop(now) {
+    var dt = Math.min(0.05, (now - last) / 1000 || 0); last = now;
+    draw(dt, now);
+    raf = requestAnimationFrame(loop);
+  }
+
+  function start() {
+    cancelAnimationFrame(raf);
+    build();
+    if (reduce) { draw(0, 0); } else { last = performance.now(); raf = requestAnimationFrame(loop); }
+  }
+
+  var tm;
+  window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(start, 200); });
+  start();
+})();
+</script>
+</body>
+</html>
